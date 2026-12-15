@@ -1,0 +1,17 @@
+{
+  "name": "webview-zip-lint",
+  "description": "Zero-dependency D library for auditing static web ZIP archives before embedding them in offline Android WebView containers.",
+  "homepage": "https://wrapmyweb.com/website-to-apk",
+  "authors": [
+    "FrameKit Lab"
+  ],
+  "copyright": "Copyright © 2026, FrameKit Lab",
+  "license": "MIT",
+  "targetType": "library",
+  "sourcePaths": [
+    "source"
+  ],
+  "importPaths": [
+    "source"
+  ]
+}
